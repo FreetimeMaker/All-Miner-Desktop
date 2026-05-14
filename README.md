@@ -1,2 +1,2 @@
 # All-Miner-Desktop
-A Crypto Mining App for Desktop.
+A Crypto Mining App specifically for Linux Desktop.
